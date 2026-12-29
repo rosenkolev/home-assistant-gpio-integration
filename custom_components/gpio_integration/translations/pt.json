@@ -56,6 +56,12 @@
           "unique_id": "ID Único"
         }
       }
+    },
+    "error": {
+      "already_configured": "A ponte já está configurada"
+    },
+    "abort": {
+      "already_configured": "A ponte já está configurada"
     }
   },
   "error": {
